@@ -1,0 +1,8 @@
+{
+  "name": "Agro Bal",
+  "description": "Connecting Farmers, Suppliers and Buyers Across Nigeria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
